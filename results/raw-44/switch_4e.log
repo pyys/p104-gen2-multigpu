@@ -1,0 +1,26 @@
+GPU 0000:4e:00.0 | PCIe Port 0000:00:03.2
+Before:
+                  GPU             PCIe Port
+  Max         Gen1 x4        Gen3 x8
+  Current     Gen1 x4        Gen1 x4
+
+Requested: Gen2
+
+After:
+                  GPU             PCIe Port
+  Max         Gen2 x4        Gen3 x8
+  Current     Gen1 x4        Gen1 x4
+Result: requested Gen not confirmed
+GPU 0000:4e:00.0 | PCIe Port 0000:00:03.2
+Before:
+                  GPU             PCIe Port
+  Max         Gen2 x4        Gen3 x8
+  Current     Gen1 x4        Gen1 x4
+
+Requested: Gen2
+
+After:
+                  GPU             PCIe Port
+  Max         Gen2 x4        Gen3 x8
+  Current     Gen2 x4        Gen2 x4
+Result: Gen2 set

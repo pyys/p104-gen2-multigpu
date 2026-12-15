@@ -1,0 +1,5 @@
+Deprecated feature: CLEAN (/var/lib/dkms/nvidia/580.196.07/source/dkms.conf)
+Sign command: /usr/bin/kmodsign
+Binary update-secureboot-policy not found, modules won't be signed
+
+Building module(s)............. done.

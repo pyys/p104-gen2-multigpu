@@ -1,0 +1,37 @@
+Timestamp: 2026-12-14T14:43:49.671449+09:00
+GPU PCI BDF: 0000:4e:00.0
+Current PCIe link: 5.0 GT/s PCIe, x4
+Transfer: 512 MiB, pinned host memory
+Rounds per direction: 15
+H2D (RAM -> GPU) round 1: 1.632746 GB/s (328.815 ms)
+H2D (RAM -> GPU) round 2: 1.632635 GB/s (328.837 ms)
+H2D (RAM -> GPU) round 3: 1.632677 GB/s (328.829 ms)
+H2D (RAM -> GPU) round 4: 1.632887 GB/s (328.786 ms)
+H2D (RAM -> GPU) round 5: 1.632913 GB/s (328.781 ms)
+H2D (RAM -> GPU) round 6: 1.632688 GB/s (328.826 ms)
+H2D (RAM -> GPU) round 7: 1.632906 GB/s (328.783 ms)
+H2D (RAM -> GPU) round 8: 1.632839 GB/s (328.796 ms)
+H2D (RAM -> GPU) round 9: 1.632712 GB/s (328.822 ms)
+H2D (RAM -> GPU) round 10: 1.632913 GB/s (328.781 ms)
+H2D (RAM -> GPU) round 11: 1.632941 GB/s (328.776 ms)
+H2D (RAM -> GPU) round 12: 1.632490 GB/s (328.866 ms)
+H2D (RAM -> GPU) round 13: 1.632903 GB/s (328.783 ms)
+H2D (RAM -> GPU) round 14: 1.632922 GB/s (328.779 ms)
+H2D (RAM -> GPU) round 15: 1.632731 GB/s (328.818 ms)
+H2D (RAM -> GPU) median: 1.632839 GB/s
+D2H (GPU -> RAM) round 1: 1.679122 GB/s (319.733 ms)
+D2H (GPU -> RAM) round 2: 1.679070 GB/s (319.743 ms)
+D2H (GPU -> RAM) round 3: 1.679219 GB/s (319.715 ms)
+D2H (GPU -> RAM) round 4: 1.678896 GB/s (319.776 ms)
+D2H (GPU -> RAM) round 5: 1.679215 GB/s (319.715 ms)
+D2H (GPU -> RAM) round 6: 1.679224 GB/s (319.714 ms)
+D2H (GPU -> RAM) round 7: 1.678763 GB/s (319.802 ms)
+D2H (GPU -> RAM) round 8: 1.679194 GB/s (319.719 ms)
+D2H (GPU -> RAM) round 9: 1.679228 GB/s (319.713 ms)
+D2H (GPU -> RAM) round 10: 1.678752 GB/s (319.804 ms)
+D2H (GPU -> RAM) round 11: 1.679196 GB/s (319.719 ms)
+D2H (GPU -> RAM) round 12: 1.679092 GB/s (319.739 ms)
+D2H (GPU -> RAM) round 13: 1.679135 GB/s (319.731 ms)
+D2H (GPU -> RAM) round 14: 1.678964 GB/s (319.763 ms)
+D2H (GPU -> RAM) round 15: 1.679168 GB/s (319.724 ms)
+D2H (GPU -> RAM) median: 1.679135 GB/s

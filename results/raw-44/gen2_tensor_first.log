@@ -1,0 +1,7 @@
+decode 120 2.15 t/s
+3.35.282.431 I slot print_timing: id  0 | task 20 | n_gen =    100, tg =   2.07 t/s, tg_3s =   2.09 t/s
+7.20.870.465 I slot print_timing: id  0 | task 588 | n_gen =    100, tg =   2.15 t/s, tg_3s =   2.17 t/s
+7.30.176.084 I slot print_timing: id  0 | task 588 | prompt eval time =    1212.36 ms /    25 tokens (   48.49 ms per token,    20.62 tokens per second)
+7.30.176.089 I slot print_timing: id  0 | task 588 |        eval time =   55314.13 ms /   120 tokens (  464.82 ms per token,     2.15 tokens per second)
+22.17.670.808 I slot print_timing: id  0 | task 1545 | n_gen =    100, tg =   2.16 t/s, tg_3s =   2.18 t/s
+22.26.935.161 I slot print_timing: id  0 | task 1545 | prompt eval time =    1121.93 ms /    25 tokens (   44.88 ms per token,    22.28 tokens per second)

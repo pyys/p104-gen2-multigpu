@@ -1,0 +1,25 @@
+index, pstate, clocks.current.memory [MHz], clocks.current.sm [MHz], power.draw [W], utilization.gpu [%], clocks_event_reasons.active, clocks_event_reasons.hw_slowdown, clocks_event_reasons.sw_power_cap, clocks_event_reasons.sw_thermal_slowdown, clocks_event_reasons.hw_power_brake_slowdown
+0, P0, 5005 MHz, 1860 MHz, 78.52 W, 81 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+1, P0, 5005 MHz, 1885 MHz, 72.52 W, 61 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+2, P0, 405 MHz, 1898 MHz, 57.12 W, 97 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+3, P0, 405 MHz, 1860 MHz, 55.26 W, 97 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+0, P0, 5005 MHz, 1860 MHz, 80.93 W, 81 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+1, P0, 5005 MHz, 1885 MHz, 74.34 W, 61 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+2, P0, 405 MHz, 1898 MHz, 57.27 W, 97 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+3, P0, 405 MHz, 1860 MHz, 55.31 W, 97 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+0, P0, 5005 MHz, 1860 MHz, 65.26 W, 100 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+1, P0, 5005 MHz, 1885 MHz, 60.07 W, 78 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+2, P0, 405 MHz, 1898 MHz, 59.12 W, 100 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+3, P0, 405 MHz, 1860 MHz, 53.54 W, 100 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+0, P0, 5005 MHz, 1860 MHz, 79.76 W, 61 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+1, P0, 5005 MHz, 1885 MHz, 76.12 W, 100 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+2, P0, 405 MHz, 1898 MHz, 56.88 W, 98 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+3, P0, 405 MHz, 1860 MHz, 54.62 W, 98 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+0, P0, 5005 MHz, 1860 MHz, 80.39 W, 61 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+1, P0, 5005 MHz, 1873 MHz, 72.32 W, 98 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+2, P0, 405 MHz, 1898 MHz, 56.20 W, 98 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+3, P0, 405 MHz, 1860 MHz, 54.72 W, 98 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+0, P0, 5005 MHz, 1860 MHz, 81.18 W, 100 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+1, P0, 5005 MHz, 1873 MHz, 75.82 W, 92 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+2, P0, 405 MHz, 1898 MHz, 56.90 W, 100 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
+3, P0, 405 MHz, 1860 MHz, 54.03 W, 100 %, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active
