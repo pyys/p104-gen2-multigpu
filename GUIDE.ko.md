@@ -173,3 +173,11 @@ reboot
 - 패치된 드라이버 파일을 배포하지 않는다. 서명을 확인하고 로컬에서만 패치한다.
 - CUDA 가 쓰는 중에 링크를 재학습하지 않는다.
 - 검증 범위: 서버 1대, 드라이버 1개 버전에서 3분 x 6회. 장시간 운용과 부팅 시 자동 전환은 시험하지 않았다.
+
+## 10. 감사
+
+- [WJNKAC/nvidia-p104-unlock-gen2-for-linux](https://github.com/WJNKAC/nvidia-p104-unlock-gen2-for-linux): 2단계에서 쓴 2바이트 드라이버 패치
+- [sergey-automation/P104-Gen2-Linux](https://github.com/sergey-automation/P104-Gen2-Linux): 3단계에서 쓴 카드별 Gen2 전환 스크립트
+- [Swederic/nvidia-p104-pcie-gen2-unlock (이슈 #2)](https://github.com/Swederic/nvidia-p104-pcie-gen2-unlock/issues/2): 405 MHz VRAM 클럭 문제의 첫 보고,
+  그리고 이 우회책의 출발점이 된 CUDA keepalive 관찰
+- [luandapipi91/P104Unlock](https://github.com/luandapipi91/P104Unlock): [TROUBLESHOOTING.ko.md](TROUBLESHOOTING.ko.md) 에서 확인한 LNKCTL2 자율 변속 비트 단서

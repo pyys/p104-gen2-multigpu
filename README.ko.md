@@ -5,7 +5,7 @@
 **배경.** P104-100 채굴 카드는 PCIe Gen1 x4 로 묶여 있다. 선행 연구
 ([WJNKAC/nvidia-p104-unlock-gen2-for-linux](https://github.com/WJNKAC/nvidia-p104-unlock-gen2-for-linux),
 [sergey-automation/P104-Gen2-Linux](https://github.com/sergey-automation/P104-Gen2-Linux))에서 이를 Gen2 로 전환하는 방법이
-공개되어 있으나, 이 과정에서 VRAM 클럭이 저하되는 등의 문제가 보고되었다.
+공개되어 있으나, 이 과정에서 VRAM 클럭이 저하되는 등의 문제가 보고되었다 ([Swederic 이슈 #2](https://github.com/Swederic/nvidia-p104-pcie-gen2-unlock/issues/2)).
 
 > 참고: 공개 도구를 그대로 따라 적용했을 때는 일부 카드의 VRAM 클럭이 하단값(405 MHz)에 고정되고 디코드가 2.1 t/s 수준이었다.
 > [TROUBLESHOOTING.ko.md](TROUBLESHOOTING.ko.md) 참조.

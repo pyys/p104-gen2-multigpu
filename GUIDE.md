@@ -173,3 +173,11 @@ reboot
 - Do not distribute patched driver files. Verify the signature and patch locally.
 - Do not retrain the link while CUDA is in use.
 - Verified scope: 6 cycles of 3 minutes on one server and one driver version. Long-running operation and automatic switching at boot were not tested.
+
+## 10. Acknowledgments
+
+- [WJNKAC/nvidia-p104-unlock-gen2-for-linux](https://github.com/WJNKAC/nvidia-p104-unlock-gen2-for-linux): the 2-byte driver patch used in step 2
+- [sergey-automation/P104-Gen2-Linux](https://github.com/sergey-automation/P104-Gen2-Linux): the per-card Gen2 switching script used in step 3
+- [Swederic/nvidia-p104-pcie-gen2-unlock (issue #2)](https://github.com/Swederic/nvidia-p104-pcie-gen2-unlock/issues/2): first report of the 405 MHz VRAM clock problem,
+  and the CUDA keepalive observation that this workaround builds on
+- [luandapipi91/P104Unlock](https://github.com/luandapipi91/P104Unlock): the LNKCTL2 autonomous speed bit hint checked in [TROUBLESHOOTING.md](TROUBLESHOOTING.md)

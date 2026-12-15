@@ -5,7 +5,7 @@
 **Background.** P104-100 mining cards are locked to PCIe Gen1 x4. Prior work
 ([WJNKAC/nvidia-p104-unlock-gen2-for-linux](https://github.com/WJNKAC/nvidia-p104-unlock-gen2-for-linux),
 [sergey-automation/P104-Gen2-Linux](https://github.com/sergey-automation/P104-Gen2-Linux)) has published a way to switch them to Gen2,
-but problems such as a degraded VRAM clock have been reported in the process.
+but problems such as a degraded VRAM clock have been reported in the process ([Swederic issue #2](https://github.com/Swederic/nvidia-p104-pcie-gen2-unlock/issues/2)).
 
 > Note: when the public tools were applied as-is, the VRAM clock of some cards stayed at its lowest value (405 MHz) and decode was about 2.1 t/s.
 > See [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
