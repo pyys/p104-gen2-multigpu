@@ -1,6 +1,6 @@
 # P104-100 Multi-GPU PCIe Gen2 for llama.cpp Tensor Parallelism
 
-> Korean translation: [README.ko.md](README.ko.md). Reproduction: [GUIDE.md](GUIDE.md). Failure case and prior work: [TROUBLESHOOTING.md](TROUBLESHOOTING.md). Measurement details: [FINDINGS.md](FINDINGS.md).
+> 한국어판: [README.ko.md](README.ko.md). Reproduction: [GUIDE.md](GUIDE.md). Failure case and prior work: [TROUBLESHOOTING.md](TROUBLESHOOTING.md). Measurement details: [FINDINGS.md](FINDINGS.md).
 
 **Background.** P104-100 mining cards are locked to PCIe Gen1 x4. Prior work
 ([WJNKAC/nvidia-p104-unlock-gen2-for-linux](https://github.com/WJNKAC/nvidia-p104-unlock-gen2-for-linux),
